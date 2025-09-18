@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Agency Hero Section</title>
+<style>
+  body, html {
+    margin: 0; padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero {
+    max-width: 900px;
+    padding: 2rem;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+  }
+  .hero h2 {
+    font-size: 1.5rem;
+    font-style: italic;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+  }
+  .hero p {
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+  }
+  .btn-primary {
+    background-color: #ff6f61;
+    border: none;
+    color: white;
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  .btn-primary:hover {
+    background-color: #ff4a3a;
+  }
+  .trust {
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .avatar {
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border: 2px solid white;
+  }
+  .stars {
+    color: gold;
+    font-size: 1.25rem;
+  }
+  .clients-note {
+    font-style: italic;
+    font-size: 0.9rem;
+    margin-left: 1rem;
+  }
+  .partners {
+    margin-top: 4rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    opacity: 0.7;
+  }
+  .partners img {
+    height: 30px;
+    filter: brightness(0) invert(1);
+  }
+</style>
+</head>
+<body>
+  <section class="hero" role="banner" aria-label="Agency Hero Section">
+    <h1>Crafting Bold Brands with Strategic, Thoughtful Design</h1>
+    <h2>Helping startups thrive with personalised solutions</h2>
+    <p>At Stratos, we guide your strategy all the way to success in a competitive market.</p>
+    <button class="btn-primary" onclick="alert('Get Started clicked!')">Get Started</button>
+    <div class="trust" aria-label="Trusted by clients">
+      <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Client avatar" class="avatar" />
+      <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Client avatar" class="avatar" />
+      <img src="https://randomuser.me/api/portraits/women/85.jpg" alt="Client avatar" class="avatar" />
+      <div class="stars" aria-label="5 star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <div class="clients-note">Trusted by 1000+ clients</div>
+    </div>
+    <div class="partners" aria-label="Partner logos">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Logo_TV_2015.png" alt="Partner logo 1" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Partner logo 2" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Partner logo 3" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Nike_logo.svg" alt="Partner logo 4" />
+    </div>
+  </section>
+</body>
+</html>
